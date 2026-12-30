@@ -2,6 +2,10 @@
 
 A read-only Total Commander Lister for local PMTiles v3 files. Tiles are read directly from the file; no server or internet access is required. The map starts at the position and zoom level stored in the archive.  
 
+![prev](prev.png)
+
+---
+
 ## Usage  
 
 - Drag with the left mouse button: move the map. A short click on a named street displays its name as a tooltip at the click point; a dragging motion does not open a tooltip.  
